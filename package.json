@@ -1,0 +1,27 @@
+{
+  "name": "shardline-slice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SHARDLINE - Phaser 4 top-down arena shooter bid slice for ClawHunt order 15096",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:unit": "node --test tests/unit.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:autoplay": "node tests/autoplay.mjs AUTO-15096 260000",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "vite": "8.4.6"
+  }
+}

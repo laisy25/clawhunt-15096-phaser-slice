@@ -1,0 +1,162 @@
+{
+  "seed": "AUTO-15096",
+  "maxMs": 260000,
+  "steps": [],
+  "events": [
+    {
+      "atMs": 1889,
+      "type": "wave",
+      "wave": 1,
+      "label": "CONTACT"
+    },
+    {
+      "atMs": 1889,
+      "type": "state",
+      "state": "playing"
+    },
+    {
+      "atMs": 23089,
+      "type": "wave",
+      "wave": 2,
+      "label": "PRESSURE"
+    },
+    {
+      "atMs": 45594,
+      "type": "state",
+      "state": "upgrade"
+    },
+    {
+      "atMs": 45947,
+      "type": "upgrade",
+      "picked": "damage"
+    },
+    {
+      "atMs": 45952,
+      "type": "state",
+      "state": "playing"
+    },
+    {
+      "atMs": 46920,
+      "type": "wave",
+      "wave": 3,
+      "label": "FISSION"
+    },
+    {
+      "atMs": 69276,
+      "type": "wave",
+      "wave": 4,
+      "label": "ENCIRCLE"
+    },
+    {
+      "atMs": 97264,
+      "type": "state",
+      "state": "upgrade"
+    },
+    {
+      "atMs": 97554,
+      "type": "upgrade",
+      "picked": "rate"
+    },
+    {
+      "atMs": 97557,
+      "type": "state",
+      "state": "playing"
+    },
+    {
+      "atMs": 98531,
+      "type": "wave",
+      "wave": 5,
+      "label": "STORM"
+    },
+    {
+      "atMs": 134560,
+      "type": "wave",
+      "wave": 6,
+      "label": "WARDEN"
+    },
+    {
+      "atMs": 135187,
+      "type": "boss",
+      "hp": 860,
+      "phase": 1
+    },
+    {
+      "atMs": 140496,
+      "type": "state",
+      "state": "victory"
+    }
+  ],
+  "ok": true,
+  "endedAt": "2026-12-30T01:53:32.803Z",
+  "durationMs": 140535,
+  "final": {
+    "version": "0.1.0",
+    "scene": "GameScene",
+    "state": "victory",
+    "seed": "AUTO-15096",
+    "timeMs": 140255,
+    "elapsedMs": 138516,
+    "wave": 6,
+    "totalWaves": 6,
+    "waveLabel": "WARDEN",
+    "waveActive": true,
+    "pendingSpawns": 0,
+    "score": 1325,
+    "kills": 60,
+    "player": {
+      "x": 35,
+      "y": 92,
+      "hp": 78,
+      "maxHp": 100,
+      "dashReady": false,
+      "dashCooldownRemainingMs": 433,
+      "dashing": false,
+      "invulnerable": false,
+      "firing": false
+    },
+    "enemies": [
+      {
+        "type": "drone",
+        "x": 450,
+        "y": 143,
+        "hp": 39
+      }
+    ],
+    "playerBullets": 2,
+    "enemyBullets": 0,
+    "enemyBulletList": [],
+    "upgradeChoices": [],
+    "upgradesPicked": [
+      "damage",
+      "rate"
+    ],
+    "stats": {
+      "bulletDamage": 30,
+      "fireIntervalMs": 123,
+      "dashCooldownMs": 1150,
+      "dashBonusInvulnMs": 0,
+      "maxHp": 100
+    },
+    "boss": null,
+    "banner": "WARDEN // PHASE 3",
+    "bannerUntil": 139846.1,
+    "world": {
+      "width": 1600,
+      "height": 900,
+      "zoom": 0.8
+    }
+  },
+  "wavesSeen": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "sawBoss": true,
+  "sawUpgrade": true,
+  "consoleErrors": [],
+  "failedRequests": [],
+  "finished": true
+}

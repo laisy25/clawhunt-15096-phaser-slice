@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ff7ff"/><stop offset="1" stop-color="#138a9c"/>
+    </linearGradient>
+    <linearGradient id="gun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8fbff"/><stop offset="1" stop-color="#5a7684"/>
+    </linearGradient>
+  </defs>
+  <polygon points="32,3 46,30 41,48 32,41 23,48 18,30" fill="url(#body)" stroke="#aefbff" stroke-width="2"/>
+  <polygon points="32,3 37,24 27,24" fill="#d8ffff" opacity="0.85"/>
+  <ellipse cx="32" cy="28" rx="6" ry="8" fill="#06222b" stroke="#9bf7ff" stroke-width="2"/>
+  <rect x="13" y="16" width="7" height="26" rx="2" fill="url(#gun)"/>
+  <rect x="44" y="16" width="7" height="26" rx="2" fill="url(#gun)"/>
+  <rect x="26" y="48" width="12" height="12" rx="3" fill="#ff9a3c" opacity="0.95"/>
+  <circle cx="32" cy="54" r="4" fill="#fff3c4"/>
+</svg>

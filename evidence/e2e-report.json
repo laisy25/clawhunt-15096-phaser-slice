@@ -1,0 +1,85 @@
+{
+  "startedAt": "2026-12-30T01:54:59.169Z",
+  "steps": [
+    {
+      "name": "title scene loads",
+      "ok": true,
+      "detail": {
+        "scene": "TitleScene"
+      }
+    },
+    {
+      "name": "enter starts a seeded run",
+      "ok": true,
+      "detail": {
+        "seed": "E2E-15096",
+        "wave": 1,
+        "hp": 100
+      }
+    },
+    {
+      "name": "WASD moves the player",
+      "ok": true,
+      "detail": {
+        "x": 968,
+        "y": 340
+      }
+    },
+    {
+      "name": "space triggers phase dash + cooldown",
+      "ok": true,
+      "detail": {
+        "cooldownRemainingMs": 1050
+      }
+    },
+    {
+      "name": "mouse aim + held fire destroys an enemy and scores",
+      "ok": true,
+      "detail": {
+        "kills": 1,
+        "score": 10,
+        "bulletsSeen": 7
+      }
+    },
+    {
+      "name": "P pauses the simulation",
+      "ok": true,
+      "detail": {
+        "wave": 1,
+        "hp": 100
+      }
+    },
+    {
+      "name": "P resumes the simulation",
+      "ok": true,
+      "detail": {}
+    },
+    {
+      "name": "enemy pressure ends an idle run",
+      "ok": true,
+      "detail": {
+        "wave": 1,
+        "score": 10,
+        "kills": 1
+      }
+    },
+    {
+      "name": "R restarts cleanly",
+      "ok": true,
+      "detail": {
+        "score": 0,
+        "hp": 100,
+        "seed": "E2E-15096"
+      }
+    },
+    {
+      "name": "no console errors or failed requests",
+      "ok": true,
+      "detail": {
+        "errors": 0
+      }
+    }
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-30T01:55:15.549Z"
+}
